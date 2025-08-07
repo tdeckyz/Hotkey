@@ -1,10 +1,10 @@
-#Hotkey and GUI for updating shortcuts
+# Hotkey and GUI for updating shortcuts
 A python-based automation tool that allows one to assign hotkeys to type predefined message.
 This is a simple project made just to make life easier by not having to type the same thing over and over again. Best when converted and run as an executable file
 
 ---
 
-#Features
+## Features
 - Global Hotkey listener that types messages instantly
 - Simple GUI to all, view and delete hotkeys (To avoid syntax error in the JSON file)
 - Prevents multiple instances of the script (kills the exe program running)
@@ -12,7 +12,7 @@ This is a simple project made just to make life easier by not having to type the
 - Fully editable JSON file
 
 ---
-#Project Structure
+## Project Structure
 - hotkey.py         #main program running the hotkey
 - update.py         #GUI to add, view and delete hotkeys
 - shortcuts.json    #stores hotkey and message pairs. Created using update.py/update.exe if missing
@@ -20,10 +20,10 @@ This is a simple project made just to make life easier by not having to type the
 - README.md         #This file
 
 ---
-#Installation
+## Installation
 ***Clone the repository***
 
-git clone https://github.com/tdeckyz/
+git clone https://github.com/tdeckyz/Hotkey.git
 pip install -r requirements.txt
 
 pyinstaller --onefile hotkey.py
