@@ -1,0 +1,4 @@
+#This is a simple project made just to make life easier by not having to type the same thing over and over again.
+keyboard
+psutil
+pyinstaller
